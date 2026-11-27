@@ -1,7 +1,13 @@
 /*
 === Peter Szatmary - Curriculum Vitae ===
 Built with Typst using the @preview/lavandula:0.1.1 template. https://typst.app/
-Font Awesome 7 icons.
+Font Awesome 7 icons: the "Font Awesome 7 Free" and "Font Awesome 7 Brands" desktop fonts
+must be installed, otherwise every icon renders as an empty box.
+
+Build from the repository root:
+  typst compile --root . _unpublished/cv.typ docs/peter_szatmary_cv.pdf
+
+This folder starts with an underscore, so GitHub Pages does not publish it.
 */
 
 #import "@preview/lavandula:0.1.1": *
@@ -27,7 +33,7 @@ Font Awesome 7 icons.
         clip: true,
         fill: luma(220),
         stroke: 2.5pt + white,
-        image("profile.jpg", width: 100%, height: 100%, fit: "cover")
+        image("/images/me.jpg", width: 100%, height: 100%, fit: "cover")
       )
     ]
     #v(0.15cm)
@@ -56,7 +62,7 @@ Font Awesome 7 icons.
 
       Senior Software Engineer combining #highlight[13+ years of enterprise backend engineering] with high-level architectural design and modern #highlight[AI-augmented workflows].
 
-      Experienced technical lead and DevOps advocate focused on #highlight[high availability], distributed event-driven systems, and accelerated software delivery. Available for #highlight[B2B contracts].
+      Experienced technical lead and DevOps advocate focused on #highlight[high availability], distributed event-driven systems, and accelerated software delivery. Available immediately for #highlight[B2B contracts].
     ]
 
     #sidebar-section(title: "Core Stack")[
@@ -69,11 +75,12 @@ Font Awesome 7 icons.
           "Spring Boot",
           "Apache Kafka",
           "Spring REST",
+          "OpenAPI / Swagger",
+          "JPA / Hibernate",
           "Apache Flink",
-          "Apache Spark",
-          "Tomcat",
-          "JBoss / WildFly",
-          "Jersey",
+          "JUnit 5",
+          "Mockito",
+          "Maven",
         )
       )
 
@@ -83,35 +90,51 @@ Font Awesome 7 icons.
         icon-solid: true,
         skills: (
           "Kubernetes",
+          "Helm",
           "Docker",
           "Terraform",
           "GCP",
           "AWS",
           "GitLab CI/CD",
           "Jenkins",
+          "Prometheus",
+          "Grafana",
+          "OpenTelemetry",
           "Linux",
-          "SonarQube",
           "Git",
-          "Maven",
-          "Ansible",
         )
       )
     ]
 
     #colbreak()
 
-    #sidebar-section(title: "AI & Modern Tooling")[
+    #sidebar-section(title: "Core Stack (Continued)")[
       #skill-group(
-        name: "AI-Augmented Delivery",
-        icon: "wand-magic-sparkles",
+        name: "Databases & Storage",
+        icon: "database",
         icon-solid: true,
         skills: (
-          "Claude Workflows",
-          "Gemini CLI & APIs",
-          "Agentic Systems",
-          "Context Design",
-          "AI-Assisted Testing",
-          "Deterministic Guardrails",
+          "PostgreSQL",
+          "MongoDB",
+          "Oracle DB",
+          "MySQL",
+          "Redis",
+        )
+      )
+
+      #skill-group(
+        name: "Frontend & Languages",
+        icon: "code",
+        icon-solid: true,
+        skills: (
+          "React",
+          "Next.js",
+          "TypeScript",
+          "JavaScript",
+          "Python",
+          "Shell / Bash",
+          "Angular",
+          "HTML5 / CSS3",
         )
       )
     ]
@@ -130,46 +153,34 @@ Font Awesome 7 icons.
           "Distributed Caching",
         )
       )
+    ]
 
+    #sidebar-section(title: "AI & Modern Tooling")[
       #skill-group(
-        name: "Databases & Storage",
-        icon: "database",
+        name: "AI-Augmented Delivery",
+        icon: "wand-magic-sparkles",
         icon-solid: true,
         skills: (
-          "MongoDB",
-          "Oracle DB",
-          "MySQL",
-          "MariaDB",
-          "MsSQL",
-          "DB2",
-          "Neo4J",
+          "Claude Workflows",
+          "Gemini CLI & APIs",
+          "Agentic Systems",
+          "Context Design",
+          "AI-Assisted Testing",
+          "Deterministic Guardrails",
         )
       )
+    ]
 
-      #skill-group(
-        name: "Frontend & Languages",
-        icon: "code",
-        icon-solid: true,
-        skills: (
-          "React",
-          "Next.js",
-          "TypeScript",
-          "JavaScript",
-          "Python",
-          "Shell / Bash",
-          "Angular",
-          "Scala",
-          "Groovy",
-          "Thymeleaf",
-          "HTML5 / CSS3",
-        )
-      )
+    #sidebar-section(title: "Also Worked With")[
+      #set text(size: sizes.text-s2)
+      #set par(justify: false)
+      Apache Spark, Tomcat, JBoss / WildFly, Jersey, Vaadin, Play Framework, Scala, SBT, Groovy, Thymeleaf, Bootstrap, Sass, MariaDB, MS SQL Server, DB2, Neo4j, Ansible, SonarQube, Splunk, Google App Engine, Quay, Gerrit, Artifactory, Nexus.
     ]
 
     #sidebar-section(title: "Languages")[
       #context {
         set par(leading: 4.2pt)
-        for lang in ("English", "Slovak", "Czech", "German", "Hungarian") {
+        for lang in ("English (working)", "Czech (working)", "Slovak (native)", "German (basic)", "Hungarian (basic)") {
           box(
             fill: get-color("skill-box"),
             stroke: 1pt + get-color("skill-box").darken(8%),
@@ -202,15 +213,15 @@ Font Awesome 7 icons.
 
       #section-element(
         title: "Senior Software Engineer @ Conrad Electronic",
-        info: [_07/2021 --- Present | Prague (Remote friendly)_],
+        info: [_07/2021 --- 07/2026 | Prague (Remote friendly)_],
         [
-          *Core Checkout, Cart & Payment Processing Platform* _(07/2025 --- Present)_
+          *Core Checkout, Cart & Payment Processing Platform* _(07/2025 --- 07/2026)_
           #set text(size: sizes.text-s2)
           #set par(justify: false)
           #icon-list((
-            (icon: "cart-shopping", icon-solid: true, text: [Architect and develop mission-critical backend services for checkout, shopping cart, and payment processing, ensuring #highlight[high availability] and fault tolerance during peak commercial sales traffic.]),
-            (icon: "bolt", icon-solid: true, text: [Implement event-driven architecture using #highlight[Apache Kafka] and #highlight[Spring Boot (Java 21)] to streamline order lifecycle events and distributed transaction consistency across microservices.]),
-            (icon: "cloud", icon-solid: true, text: [Manage cloud infrastructure and automated delivery pipelines on #highlight[GCP] and #highlight[Kubernetes] using #highlight[Terraform] and #highlight[GitLab CI/CD].]),
+            (icon: "cart-shopping", icon-solid: true, text: [Architected and developed mission-critical backend services for checkout, shopping cart, and payment processing, ensuring #highlight[high availability] and fault tolerance during peak commercial sales traffic.]),
+            (icon: "bolt", icon-solid: true, text: [Implemented event-driven architecture using #highlight[Apache Kafka] and #highlight[Spring Boot (Java 21)] to streamline order lifecycle events and distributed transaction consistency across microservices.]),
+            (icon: "cloud", icon-solid: true, text: [Managed cloud infrastructure and automated delivery pipelines on #highlight[GCP] and #highlight[Kubernetes] using #highlight[Terraform] and #highlight[GitLab CI/CD].]),
           ))
 
           #v(0.35em)
@@ -341,11 +352,11 @@ Font Awesome 7 icons.
       )
     ]
 
-    #section(title: "Certifications & Continuous Learning")[
+    #section(title: "Courses & Continuous Learning")[
       #set text(size: sizes.text-s2)
       #set par(justify: false)
       #icon-list((
-        (icon: "certificate", icon-solid: true, text: [#highlight[AWS Certified Developer Associate] --- Udemy (2021)]),
+        (icon: "certificate", icon-solid: true, text: [#highlight[AWS Certified Developer Associate: Exam Preparation Course] --- Udemy (2021)]),
         (icon: "shield-halved", icon-solid: true, text: [#highlight[Software Architecture: Security & REST] --- Udemy (2021)]),
         (icon: "cubes", icon-solid: true, text: [#highlight[Microservices Architecture & Spring Cloud] --- Udemy (2021, 2017)]),
         (icon: "diagram-project", icon-solid: true, text: [#highlight[Complete Guide to Becoming a Software Architect] --- Udemy (2021)]),

@@ -1104,23 +1104,27 @@ header .top-bar {
 }
 header .logo {
 	float: left;
-	margin-left: 20px;
-	margin-right: 50px;
+	margin-left: 12px;
+	margin-right: 28px;
 	margin-top: 25px;
 	position: relative;
 }
-header .logo a {
+header .logo a,
+header .logo a:visited {
 	display: block;
 	margin: 0;
 	padding: 0;
 	border: none;
-	font: 0/0 a;
-	text-shadow: none;
-	color: transparent;
-	width: 92px;
-	height: 15px;
-
-	background-size: 92px 15px;
+	font-family: "poppins-semibold", sans-serif;
+	font-size: 1.5rem;
+	line-height: 16px;
+	letter-spacing: .05rem;
+	white-space: nowrap;
+	color: #FFFFFF;
+}
+header .logo a:hover,
+header .logo a:focus {
+	color: #2FDB49;
 }
 
 /**

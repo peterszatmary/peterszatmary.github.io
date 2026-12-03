@@ -14,6 +14,9 @@ This folder starts with an underscore, so GitHub Pages does not publish it.
 
 #show: lavandula-theme
 
+// One icon for every bullet in the main column (experience, projects, courses).
+#let bullet-icon = "angle-right"
+
 #set text(lang: "en")
 #set document(
   title: "Peter Szatmary - Senior Java & Cloud Engineer (CV)",
@@ -203,10 +206,10 @@ This folder starts with an underscore, so GitHub Pages does not publish it.
           #set text(size: sizes.text-s2)
           #set par(justify: false)
           #icon-list((
-            (icon: "laptop-code", icon-solid: true, text: [Architected and delivered end-to-end full-stack web applications (#highlight[Next.js, React, TypeScript]) engineered via agentic AI workflows with focus on SSR, high performance, and modular architecture.]),
-            (icon: "cubes", icon-solid: true, text: [Integrated production third-party SaaS platforms including payments & webhooks (#highlight[Lemon Squeezy]), cloud object storage (#highlight[Cloudflare R2]), transactional email (#highlight[Resend]), and error observability (#highlight[Sentry]).]),
-            (icon: "robot", icon-solid: true, text: [Developed custom CLI commands, skills, and autonomous agent workflows with Anthropic Claude and Google Gemini, automating architectural refactoring, API scaffolding, and unit test generation.]),
-            (icon: "chart-line", icon-solid: true, text: [Benchmarked real-world productivity multipliers, context window management, and deterministic guardrails for AI-assisted enterprise software delivery.]),
+            (icon: bullet-icon, icon-solid: true, text: [Architected and delivered end-to-end full-stack web applications (#highlight[Next.js, React, TypeScript]) engineered via agentic AI workflows with focus on SSR, high performance, and modular architecture.]),
+            (icon: bullet-icon, icon-solid: true, text: [Integrated production third-party SaaS platforms including payments & webhooks (#highlight[Lemon Squeezy]), cloud object storage (#highlight[Cloudflare R2]), transactional email (#highlight[Resend]), and error observability (#highlight[Sentry]).]),
+            (icon: bullet-icon, icon-solid: true, text: [Developed custom CLI commands, skills, and autonomous agent workflows with Anthropic Claude and Google Gemini, automating architectural refactoring, API scaffolding, and unit test generation.]),
+            (icon: bullet-icon, icon-solid: true, text: [Benchmarked real-world productivity multipliers, context window management, and deterministic guardrails for AI-assisted enterprise software delivery.]),
           ))
         ],
       )
@@ -219,9 +222,9 @@ This folder starts with an underscore, so GitHub Pages does not publish it.
           #set text(size: sizes.text-s2)
           #set par(justify: false)
           #icon-list((
-            (icon: "cart-shopping", icon-solid: true, text: [Architected and developed mission-critical backend services for checkout, shopping cart, and payment processing, ensuring #highlight[high availability] and fault tolerance during peak commercial sales traffic.]),
-            (icon: "bolt", icon-solid: true, text: [Implemented event-driven architecture using #highlight[Apache Kafka] and #highlight[Spring Boot (Java 21)] to streamline order lifecycle events and distributed transaction consistency across microservices.]),
-            (icon: "cloud", icon-solid: true, text: [Managed cloud infrastructure and automated delivery pipelines on #highlight[GCP] and #highlight[Kubernetes] using #highlight[Terraform] and #highlight[GitLab CI/CD].]),
+            (icon: bullet-icon, icon-solid: true, text: [Architected and developed mission-critical backend services for checkout, shopping cart, and payment processing, ensuring #highlight[high availability] and fault tolerance during peak commercial sales traffic.]),
+            (icon: bullet-icon, icon-solid: true, text: [Implemented event-driven architecture using #highlight[Apache Kafka] and #highlight[Spring Boot (Java 21)] to streamline order lifecycle events and distributed transaction consistency across microservices.]),
+            (icon: bullet-icon, icon-solid: true, text: [Managed cloud infrastructure and automated delivery pipelines on #highlight[GCP] and #highlight[Kubernetes] using #highlight[Terraform] and #highlight[GitLab CI/CD].]),
           ))
 
           #v(0.35em)
@@ -229,9 +232,9 @@ This folder starts with an underscore, so GitHub Pages does not publish it.
           #set text(size: sizes.text-s2)
           #set par(justify: false)
           #icon-list((
-            (icon: "layer-group", icon-solid: true, text: [Led backend modernization for Conrad's product catalog platform (#highlight[conrad.cz]), driving end-to-end cloud-native migration from legacy infrastructure to a modern scalable stack.]),
-            (icon: "rocket", icon-solid: true, text: [Engineered high-throughput REST APIs and data processing pipelines handling millions of product records and high-frequency catalog search queries.]),
-            (icon: "wrench", icon-solid: true, text: [Automated infrastructure provisioning and containerized delivery pipelines using #highlight[Terraform], #highlight[Docker], and #highlight[GitLab CI/CD], boosting deployment reliability.]),
+            (icon: bullet-icon, icon-solid: true, text: [Led backend modernization for Conrad's product catalog platform (#highlight[conrad.cz]), driving end-to-end cloud-native migration from legacy infrastructure to a modern scalable stack.]),
+            (icon: bullet-icon, icon-solid: true, text: [Engineered high-throughput REST APIs and data processing pipelines handling millions of product records and high-frequency catalog search queries.]),
+            (icon: bullet-icon, icon-solid: true, text: [Automated infrastructure provisioning and containerized delivery pipelines using #highlight[Terraform], #highlight[Docker], and #highlight[GitLab CI/CD], boosting deployment reliability.]),
           ))
         ],
       )
@@ -244,10 +247,10 @@ This folder starts with an underscore, so GitHub Pages does not publish it.
           #set text(size: sizes.text-s2)
           #set par(justify: false)
           #icon-list((
-            (icon: "network-wired", icon-solid: true, text: [Architected and delivered scalable microservices (#highlight[Java 8/11, Spring Boot]) and micro-frontends (#highlight[Angular]) deployed on multi-tenant #highlight[Kubernetes] clusters.]),
-            (icon: "diagram-project", icon-solid: true, text: [Engineered high-throughput batch and stream-processing jobs (#highlight[Apache Flink, Java]) for geospatial mapping features including road signs, junctions, and navigation layers.]),
-            (icon: "gears", icon-solid: true, text: [Spearheaded enterprise CI/CD modernization: migrated build pipelines from ElectricFlow to #highlight[Jenkins], containerizing build environments (#highlight[Docker, Quay]) towards #highlight[GitLab CI].]),
-            (icon: "graduation-cap", icon-solid: true, text: [Served as technical mentor, coaching cross-functional engineering teams on container orchestration (Kubernetes, Docker) and modern DevOps practices.]),
+            (icon: bullet-icon, icon-solid: true, text: [Architected and delivered scalable microservices (#highlight[Java 8/11, Spring Boot]) and micro-frontends (#highlight[Angular]) deployed on multi-tenant #highlight[Kubernetes] clusters.]),
+            (icon: bullet-icon, icon-solid: true, text: [Engineered high-throughput batch and stream-processing jobs (#highlight[Apache Flink, Java]) for geospatial mapping features including road signs, junctions, and navigation layers.]),
+            (icon: bullet-icon, icon-solid: true, text: [Spearheaded enterprise CI/CD modernization: migrated build pipelines from ElectricFlow to #highlight[Jenkins], containerizing build environments (#highlight[Docker, Quay]) towards #highlight[GitLab CI].]),
+            (icon: bullet-icon, icon-solid: true, text: [Served as technical mentor, coaching cross-functional engineering teams on container orchestration (Kubernetes, Docker) and modern DevOps practices.]),
           ))
 
           #v(0.35em)
@@ -255,8 +258,8 @@ This folder starts with an underscore, so GitHub Pages does not publish it.
           #set text(size: sizes.text-s2)
           #set par(justify: false)
           #icon-list((
-            (icon: "database", icon-solid: true, text: [Developed high-performance backend mapping services for global geospatial navigation datasets using #highlight[Java, Scala], and #highlight[SBT].]),
-            (icon: "check-double", icon-solid: true, text: [Optimized automated integration testing workflows and continuous delivery pipelines on #highlight[AWS] and Jenkins, shortening developer feedback loops.]),
+            (icon: bullet-icon, icon-solid: true, text: [Developed high-performance backend mapping services for global geospatial navigation datasets using #highlight[Java, Scala], and #highlight[SBT].]),
+            (icon: bullet-icon, icon-solid: true, text: [Optimized automated integration testing workflows and continuous delivery pipelines on #highlight[AWS] and Jenkins, shortening developer feedback loops.]),
           ))
         ],
       )
@@ -272,8 +275,8 @@ This folder starts with an underscore, so GitHub Pages does not publish it.
           #set text(size: sizes.text-s2)
           #set par(justify: false)
           #icon-list((
-            (icon: "cube", icon-solid: true, text: [Architected and delivered the production-ready prototype for an enterprise IoT platform utilizing #highlight[Spring Boot] microservices and #highlight[Angular] orchestrated on #highlight[Kubernetes].]),
-            (icon: "screwdriver-wrench", icon-solid: true, text: [Designed and implemented core CI/CD DevOps infrastructure with Jenkins, Docker, Sonatype Nexus, and GitLab.]),
+            (icon: bullet-icon, icon-solid: true, text: [Architected and delivered the production-ready prototype for an enterprise IoT platform utilizing #highlight[Spring Boot] microservices and #highlight[Angular] orchestrated on #highlight[Kubernetes].]),
+            (icon: bullet-icon, icon-solid: true, text: [Designed and implemented core CI/CD DevOps infrastructure with Jenkins, Docker, Sonatype Nexus, and GitLab.]),
           ))
         ],
       )
@@ -285,8 +288,8 @@ This folder starts with an underscore, so GitHub Pages does not publish it.
           #set text(size: sizes.text-s2)
           #set par(justify: false)
           #icon-list((
-            (icon: "map-location-dot", icon-solid: true, text: [Delivered full-stack mapping platform features and automated test suites with Java 8, Spring, Oracle DB, and modern web UI.]),
-            (icon: "code-branch", icon-solid: true, text: [Established modern architectural patterns and continuous integration workflows that created lasting standards across the team.]),
+            (icon: bullet-icon, icon-solid: true, text: [Delivered full-stack mapping platform features and automated test suites with Java 8, Spring, Oracle DB, and modern web UI.]),
+            (icon: bullet-icon, icon-solid: true, text: [Established modern architectural patterns and continuous integration workflows that created lasting standards across the team.]),
           ))
         ],
       )
@@ -298,8 +301,8 @@ This folder starts with an underscore, so GitHub Pages does not publish it.
           #set text(size: sizes.text-s2)
           #set par(justify: false)
           #icon-list((
-            (icon: "money-bill-transfer", icon-solid: true, text: [Spearheaded technical migration of a mission-critical German interbank ETL application from Java 5 to #highlight[Java 8], substantially improving calculation throughput.]),
-            (icon: "users-gear", icon-solid: true, text: [Served as internal Tech Lead: architected attendance and automated interview platforms; mentored junior engineers.]),
+            (icon: bullet-icon, icon-solid: true, text: [Spearheaded technical migration of a mission-critical German interbank ETL application from Java 5 to #highlight[Java 8], substantially improving calculation throughput.]),
+            (icon: bullet-icon, icon-solid: true, text: [Served as internal Tech Lead: architected attendance and automated interview platforms; mentored junior engineers.]),
           ))
         ],
       )
@@ -311,8 +314,8 @@ This folder starts with an underscore, so GitHub Pages does not publish it.
           #set text(size: sizes.text-s2)
           #set par(justify: false)
           #icon-list((
-            (icon: "building-columns", icon-solid: true, text: [Delivered customer self-service enterprise portal (#highlight[Webcentrum]) for a major regional utility provider, serving thousands of active consumers.]),
-            (icon: "chart-line", icon-solid: true, text: [Engineered internal B2B enterprise applications and automated reporting systems using Java, IBM WebSphere Portal, BIRT, and DB2.]),
+            (icon: bullet-icon, icon-solid: true, text: [Delivered customer self-service enterprise portal (#highlight[Webcentrum]) for a major regional utility provider, serving thousands of active consumers.]),
+            (icon: bullet-icon, icon-solid: true, text: [Engineered internal B2B enterprise applications and automated reporting systems using Java, IBM WebSphere Portal, BIRT, and DB2.]),
           ))
         ],
       )
@@ -323,9 +326,9 @@ This folder starts with an underscore, so GitHub Pages does not publish it.
         #set text(size: sizes.text-s2)
         #set par(justify: false)
         #icon-list((
-          (icon: "globe", icon-solid: true, text: [#highlight[pokemongo.sk (2026)]: Jamstack interactive Pokédex and Pokémon card store directory across SK & CZ. Engineered with Astro, Tailwind CSS, TypeScript (#link("https://pokemongo.sk")[pokemongo.sk]).]),
-          (icon: "gamepad", icon-solid: true, text: [#highlight[kryptotipy.sk (2026)]: Interactive crypto market educational game with real-time CoinGecko API data & CI/CD (#link("https://kryptotipy.sk")[kryptotipy.sk]).]),
-          (icon: "briefcase", icon-solid: true, text: [#highlight[peterszatmary.com]: Professional personal engineering portfolio showcase (#link("https://peterszatmary.com")[peterszatmary.com]).]),
+          (icon: bullet-icon, icon-solid: true, text: [#highlight[pokemongo.sk (2026)]: Jamstack interactive Pokédex and Pokémon card store directory across SK & CZ. Engineered with Astro, Tailwind CSS, TypeScript (#link("https://pokemongo.sk")[pokemongo.sk]).]),
+          (icon: bullet-icon, icon-solid: true, text: [#highlight[kryptotipy.sk (2026)]: Interactive crypto market educational game with real-time CoinGecko API data & CI/CD (#link("https://kryptotipy.sk")[kryptotipy.sk]).]),
+          (icon: bullet-icon, icon-solid: true, text: [#highlight[peterszatmary.com]: Professional personal engineering portfolio showcase (#link("https://peterszatmary.com")[peterszatmary.com]).]),
         ))
       ]
 
@@ -333,8 +336,8 @@ This folder starts with an underscore, so GitHub Pages does not publish it.
         #set text(size: sizes.text-s2)
         #set par(justify: false)
         #icon-list((
-          (icon: "github", text: [Contributor to `learnxinyminutes-docs` (community programming language reference).]),
-          (icon: "github", text: [Contributor to `neo-project/neo-devpack-java` and `neo-project/examples-java` on GitHub.]),
+          (icon: bullet-icon, icon-solid: true, text: [Contributor to `learnxinyminutes-docs` (community programming language reference).]),
+          (icon: bullet-icon, icon-solid: true, text: [Contributor to `neo-project/neo-devpack-java` and `neo-project/examples-java` on GitHub.]),
         ))
       ]
     ]
@@ -356,13 +359,13 @@ This folder starts with an underscore, so GitHub Pages does not publish it.
       #set text(size: sizes.text-s2)
       #set par(justify: false)
       #icon-list((
-        (icon: "certificate", icon-solid: true, text: [#highlight[AWS Certified Developer Associate: Exam Preparation Course] --- Udemy (2021)]),
-        (icon: "shield-halved", icon-solid: true, text: [#highlight[Software Architecture: Security & REST] --- Udemy (2021)]),
-        (icon: "cubes", icon-solid: true, text: [#highlight[Microservices Architecture & Spring Cloud] --- Udemy (2021, 2017)]),
-        (icon: "diagram-project", icon-solid: true, text: [#highlight[Complete Guide to Becoming a Software Architect] --- Udemy (2021)]),
-        (icon: "fire", icon-solid: true, text: [#highlight[Apache Spark: Scalable Machine Learning & Big Data] --- edX (2015)]),
-        (icon: "bolt", icon-solid: true, text: [#highlight[Reactive Programming (RxJava) & TypeScript Fundamentals] --- Pluralsight (2016)]),
-        (icon: "server", icon-solid: true, text: [#highlight[Linux System Administration] --- T-Systems Slovakia / CentOS (2010)]),
+        (icon: bullet-icon, icon-solid: true, text: [#highlight[AWS Certified Developer Associate: Exam Preparation Course] --- Udemy (2021)]),
+        (icon: bullet-icon, icon-solid: true, text: [#highlight[Software Architecture: Security & REST] --- Udemy (2021)]),
+        (icon: bullet-icon, icon-solid: true, text: [#highlight[Microservices Architecture & Spring Cloud] --- Udemy (2021, 2017)]),
+        (icon: bullet-icon, icon-solid: true, text: [#highlight[Complete Guide to Becoming a Software Architect] --- Udemy (2021)]),
+        (icon: bullet-icon, icon-solid: true, text: [#highlight[Apache Spark: Scalable Machine Learning & Big Data] --- edX (2015)]),
+        (icon: bullet-icon, icon-solid: true, text: [#highlight[Reactive Programming (RxJava) & TypeScript Fundamentals] --- Pluralsight (2016)]),
+        (icon: bullet-icon, icon-solid: true, text: [#highlight[Linux System Administration] --- T-Systems Slovakia / CentOS (2010)]),
       ))
     ]
   ],

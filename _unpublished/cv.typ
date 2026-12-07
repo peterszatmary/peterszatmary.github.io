@@ -76,7 +76,7 @@ This folder starts with an underscore, so GitHub Pages does not publish it.
 
       Senior Software Engineer combining #highlight[13+ years of enterprise backend engineering] with high-level architectural design and modern #highlight[AI-augmented workflows].
 
-      Experienced technical lead and DevOps advocate focused on #highlight[high availability], distributed event-driven systems, and accelerated software delivery. #if b2b [Available immediately for #highlight[B2B contracts].] else [Available #highlight[immediately].]
+      Experienced technical lead and DevOps advocate focused on #highlight[high availability], distributed systems, and accelerated software delivery. #if b2b [Available immediately for #highlight[B2B contracts].] else [Available #highlight[immediately].]
     ]
 
     #sidebar-section(title: "Core Stack")[
@@ -87,10 +87,10 @@ This folder starts with an underscore, so GitHub Pages does not publish it.
         skills: (
           "Java 21",
           "Spring Boot",
-          "Apache Kafka",
           "Spring REST",
           "OpenAPI / Swagger",
           "JPA / Hibernate",
+          "Apache Kafka",
           "Apache Flink",
           "JUnit 5",
           "Mockito",
@@ -231,7 +231,7 @@ This folder starts with an underscore, so GitHub Pages does not publish it.
           #set par(justify: false)
           #icon-list((
             (icon: bullet-icon, icon-solid: true, text: [Architected and developed mission-critical backend services for checkout, shopping cart, and payment processing, ensuring #highlight[high availability] and fault tolerance during peak commercial sales traffic.]),
-            (icon: bullet-icon, icon-solid: true, text: [Implemented event-driven architecture using #highlight[Apache Kafka] and #highlight[Spring Boot (Java 21)] to streamline order lifecycle events and distributed transaction consistency across microservices.]),
+            (icon: bullet-icon, icon-solid: true, text: [Developed #highlight[Spring Boot (Java 21)] services producing and consuming order lifecycle events over #highlight[Apache Kafka].]),
             (icon: bullet-icon, icon-solid: true, text: [Managed cloud infrastructure and automated delivery pipelines on #highlight[GCP] and #highlight[Kubernetes] using #highlight[Terraform] and #highlight[GitLab CI/CD].]),
           ))
 

@@ -4,8 +4,15 @@ Built with Typst using the @preview/lavandula:0.1.1 template. https://typst.app/
 Font Awesome 7 icons: the "Font Awesome 7 Free" and "Font Awesome 7 Brands" desktop fonts
 must be installed, otherwise every icon renders as an empty box.
 
-Build from the repository root:
-  typst compile --root . _unpublished/cv.typ docs/peter_szatmary_cv.pdf
+Two variants are built from this one file, from the repository root:
+
+  B2B / contractor (default, published on the website):
+    typst compile --root . _unpublished/cv.typ docs/peter_szatmary_cv.pdf
+
+  Employee (not published, send it directly):
+    typst compile --root . --input variant=employee _unpublished/cv.typ _unpublished/peter_szatmary_cv_employee.pdf
+
+The employee variant only drops the B2B wording (subtitle and About me).
 
 This folder starts with an underscore, so GitHub Pages does not publish it.
 */
@@ -16,6 +23,9 @@ This folder starts with an underscore, so GitHub Pages does not publish it.
 
 // One icon for every bullet in the main column (experience, projects, courses).
 #let bullet-icon = "angle-right"
+
+// Variant switch: pass `--input variant=employee` for the employee version.
+#let b2b = sys.inputs.at("variant", default: "b2b") != "employee"
 
 #set text(lang: "en")
 #set document(
@@ -46,7 +56,7 @@ This folder starts with an underscore, so GitHub Pages does not publish it.
       #v(-0.4em)
       #text(weight: "semibold", size: sizes.text-b1, fill: rgb("#313131"))[Senior Java & Cloud Engineer] \
       #v(-0.2em)
-      #text(size: sizes.text-s3, fill: luma(100))[B2B Contracts | Distributed Systems | Cloud & AI]
+      #text(size: sizes.text-s3, fill: luma(100))[#if b2b [B2B Contracts | ]Distributed Systems | Cloud & AI]
     ]
     #v(0.1cm)
 
@@ -65,7 +75,7 @@ This folder starts with an underscore, so GitHub Pages does not publish it.
 
       Senior Software Engineer combining #highlight[13+ years of enterprise backend engineering] with high-level architectural design and modern #highlight[AI-augmented workflows].
 
-      Experienced technical lead and DevOps advocate focused on #highlight[high availability], distributed event-driven systems, and accelerated software delivery. Available immediately for #highlight[B2B contracts].
+      Experienced technical lead and DevOps advocate focused on #highlight[high availability], distributed event-driven systems, and accelerated software delivery. #if b2b [Available immediately for #highlight[B2B contracts].] else [Available #highlight[immediately].]
     ]
 
     #sidebar-section(title: "Core Stack")[
@@ -199,17 +209,14 @@ This folder starts with an underscore, so GitHub Pages does not publish it.
   main-content: [
     #section(title: "Experience")[
       #section-element(
-        title: "Senior Full-Stack & AI Systems Engineer @ Independent R&D",
-        info: [_2024 --- Present | Prague (Remote)_],
+        title: "Technical Consultant, Identity Management @ AMI Praha",
+        info: [_09/2026 --- 11/2026 | Prague_],
         [
-          *AI-Augmented Systems & Full-Stack Product Delivery*
           #set text(size: sizes.text-s2)
           #set par(justify: false)
           #icon-list((
-            (icon: bullet-icon, icon-solid: true, text: [Architected and delivered end-to-end full-stack web applications (#highlight[Next.js, React, TypeScript]) engineered via agentic AI workflows with focus on SSR, high performance, and modular architecture.]),
-            (icon: bullet-icon, icon-solid: true, text: [Integrated production third-party SaaS platforms including payments & webhooks (#highlight[Lemon Squeezy]), cloud object storage (#highlight[Cloudflare R2]), transactional email (#highlight[Resend]), and error observability (#highlight[Sentry]).]),
-            (icon: bullet-icon, icon-solid: true, text: [Developed custom CLI commands, skills, and autonomous agent workflows with Anthropic Claude and Google Gemini, automating architectural refactoring, API scaffolding, and unit test generation.]),
-            (icon: bullet-icon, icon-solid: true, text: [Benchmarked real-world productivity multipliers, context window management, and deterministic guardrails for AI-assisted enterprise software delivery.]),
+            (icon: bullet-icon, icon-solid: true, text: [Onboarding and training in identity management (IdM / IGA) on the open-source #highlight[midPoint] platform, in preparation for customer integration projects.]),
+            (icon: bullet-icon, icon-solid: true, text: [Short engagement exploring a move into IAM consulting; since returned to hands-on backend engineering.]),
           ))
         ],
       )
@@ -263,11 +270,7 @@ This folder starts with an underscore, so GitHub Pages does not publish it.
           ))
         ],
       )
-    ]
 
-    #colbreak()
-
-    #section(title: "Experience (Continued)")[
       #section-element(
         title: "Senior Software Consultant @ Codexa s.r.o",
         info: [_07/2017 --- 02/2018 | Kosice, Slovakia_],
@@ -307,6 +310,11 @@ This folder starts with an underscore, so GitHub Pages does not publish it.
         ],
       )
 
+    ]
+
+    #colbreak()
+
+    #section(title: "Experience (Continued)")[
       #section-element(
         title: "Java Solution Specialist @ VSE a.s. (RWE Group)",
         info: [_09/2013 --- 10/2014 | Kosice, Slovakia_],
@@ -322,6 +330,20 @@ This folder starts with an underscore, so GitHub Pages does not publish it.
     ]
 
     #section(title: "Selected Projects & Open Source")[
+      #section-element(
+        title: "Wisdom Effect (SaaS product, side project)",
+        info: [_2024 --- Present | #link("https://wisdomeffectapp.com")[wisdomeffectapp.com]_],
+        [
+          #set text(size: sizes.text-s2)
+          #set par(justify: false)
+          #icon-list((
+            (icon: bullet-icon, icon-solid: true, text: [Built and operate a live SaaS that generates print-ready puzzle books for Amazon KDP: 52 puzzle types, visual editor, PDF export (#highlight[Next.js, React, TypeScript]).]),
+            (icon: bullet-icon, icon-solid: true, text: [Integrated payments & webhooks (#highlight[Lemon Squeezy]), object storage (#highlight[Cloudflare R2]), transactional email (#highlight[Resend]), and error observability (#highlight[Sentry]).]),
+            (icon: bullet-icon, icon-solid: true, text: [Engineered with agentic AI workflows (#highlight[Claude, Gemini]): custom CLI commands, skills, and automated refactoring and test generation with deterministic guardrails.]),
+          ))
+        ],
+      )
+
       #section-element(title: "Independent Web Applications")[
         #set text(size: sizes.text-s2)
         #set par(justify: false)

@@ -62,6 +62,7 @@ This folder starts with an underscore, so GitHub Pages does not publish it.
 
     #contact-list((
       (icon: "envelope", icon-solid: true, text: link("mailto:peter.szatmary@gmail.com")[peter.szatmary\@gmail.com]),
+      (icon: "phone", icon-solid: true, text: link("tel:+420704699875")[(+420) 704 699 875]),
       (icon: "phone", icon-solid: true, text: link("tel:+421944713969")[(+421) 944 713 969]),
       (icon: "location-dot", icon-solid: true, text: [Prague, Czech Republic]),
       (icon: "globe", text: link("https://peterszatmary.com")[peterszatmary.com]),
